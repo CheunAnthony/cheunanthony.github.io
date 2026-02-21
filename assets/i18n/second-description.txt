@@ -1,0 +1,10 @@
+Network intrusion detection is a crucial part of cybersecurity. It involves constantly monitoring network traffic for any suspicious activity or
+potential threat that might indicate a security breach. Due to the exponential increase in data on networks in volume, speed and variety, this
+poses new constraints that severely test traditional intrusion detection systems. Machine learning-based network intrusion detection is therefore
+proving to be a credible alternative for identifying anomalies and malicious activity within the network. Our paper introduces an advanced and
+robust machine learning-based network intrusion detection framework that uses Gaussian mixture SMOTE to address data imbalance and add
+meta features to improve model performance as well as feature selection to reduce the computational cost and enhance model interpretability. Our
+model has been evaluated on the CIC-IDS-2018 dataset, among the algorithms that have been evaluated, RandomForest has achieved the highest
+accuracy of 99.96%, followed by our ensemble model made up of 3 other models, which got an accuracy of 99.69% and Xgboost with an accuracy
+of 99.15%. We have also assessed how a large language model performs in the context of network intrusion detection by fine-tuning Llama 3.1 8
+billion, and we were able to have an accuracy of 96.17%.
